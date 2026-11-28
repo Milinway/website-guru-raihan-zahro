@@ -10,6 +10,7 @@ const syamil = "Makasih ya ust ustadz udah ngajarin kita semua. Terima kasih ata
 const rustu = "makasih atas segala bimbingannya dan semoga ustadz dan ustadzah sehat selalu dan selalu mengingat kami";
 const mujek = "semoga ustadzah zahro cepat nikah dan selalu sehat, terima kasih atas bimbingannya selama ini, selamat hari guru!";
 const nabil = "";
+const pojan = "tar, Ungkapan terima kasih yang sebesar besarnya saya ucapkan untuk Ustadz dan Ustadzah yang selalu sabar menghadapi kami dengan segala tingkah dan cerita. Terima kasih sudah menjadi tempat kami belajar, bertanya, dan memperbaiki diri. Semoga setiap ilmu yang diberikan menjadi amal jariyah, setiap lelah menjadi pahala, dan setiap kebaikan dibalas dengan keberkahan dari Allah SWT. Semoga semangat mendidiknya nggak pernah padam. Barakallahu fiikum, Ustadz dan Ustadzah";
 const fatih = "buat ust rehan semoga makin sabar menghadapi kami semua yang agak agak, buat ustadzah zahro semoga cepat nikah dan dilancarkan rezekinya <3";
 const zikri = "Selamat Hari Guru! Terima kasih sudah selalu sabar ngajarin, membimbing, dan berbagi banyak ilmu. Semoga Ustadz/ah selalu sehat dan bahagia. Terima kasih sudah jadi bagian penting dalam perjalanan kami.";
 const zaldi = "Selamat Hari guru ustadz dan Ustadzah, semoga ustadz dan ustadzah sehat selalu";
@@ -19,8 +20,9 @@ const danish = "panjang umur ust ustadzah selamat hari guru";
 const reza = "terima kasih ust ustadzah atas bimbingannya selama ini, semoga selalu sehat dan bahagia. selamat hari guru!";
 const angga = "semoga sukses hingga bertemu di surga nanti";
 const mamat = "";
-const chalim = "";
-const zx = "";
+const chalim = "Selamat Hari Guru, ustad Rehan sma ustadzah Zahro! Terima kasih banyak sudah sabar ngajarin dan ngebimbing selama ini. Sehat selalu dan berkah terus ilmunya ustad/zah";
+const zx = "Terima kasih saya ucapkan kepada ustdadz dan ustadzah atas ilmu dan kesabaran dalam mendidik kami, semoga segala perjuangan dan kesabaran yang telah ustadz dan ustadzah berikan, allah membalas berlipat-ganda di yaumil akhir kelak";
+const hilmi = "";
 const dani = "semoga apa yang selalu dzah zahro lakukan buat kita selalu dikenang sepanjang masa";
 const PESAN_CONTOH = "Selamat Hari Guru! Terima kasih atas bimbingan dan dedikasi Anda dalam mendidik kami. Semoga selalu sehat dan bahagia. 🙏📚";
 const vio = "Terima Kasih Saya Ucapkan, Barakallah fii Ilmi, Semoga Allah membalas setiap ilmu yang diajarkan dengan pahala jariyah yang terus mengalir dan Semoga setiap langkah pengabdian bernilai ibadah dan membawa keberkahan Ustadz Dan Ustadzah";
@@ -33,14 +35,14 @@ const SISWA = [
   { nama: "Danish Mirza Al Athar", pesan: danish },
   { nama: "Fachreza Aqmal Liyan Pradana", pesan: reza },
   { nama: "Fathi Hylmi Dzakwan", pesan: PESAN_CONTOH },
-  { nama: "Fauzan Lathyf Sujana", pesan: PESAN_CONTOH },
+  { nama: "Fauzan Lathyf Sujana", pesan: pojan },
   { nama: "Ferry Dwi Putra", pesan: PESAN_CONTOH },
   { nama: "Khairan Najib Anwar", pesan: najib },
   { nama: "Muhammad Achni Irham Alfansyah", pesan: achni },
-  { nama: "Muhammad Al Fatih Chalim", pesan: PESAN_CONTOH },
+  { nama: "Muhammad Al Fatih Chalim", pesan: chalim },
   { nama: "Muhammad Denhaaq Putra Silalahi", pesan: PESAN_CONTOH },
   { nama: "Muhammad Fatih Ilham Asy Syathir", pesan: fatih },
-  { nama: "Muhammad Fauzan Fadilah", pesan: PESAN_CONTOH },
+  { nama: "Muhammad Fauzan Fadilah", pesan: zx },
   { nama: "Muhammad Nabil Rafi' Kumara", pesan: nabil },
   { nama: "Muhammad Rizky Allif Ayatullah", pesan: PESAN_CONTOH },
   { nama: "Muhammad Sahrudin Armadani", pesan: dani },
@@ -49,7 +51,7 @@ const SISWA = [
   { nama: "Muqsith Abdul Aziz", pesan: PESAN_CONTOH },
   { nama: "Pastika Fayyadh Gaviota", pesan: vio },
   { nama: "Raihan Rafan Al Tamis", pesan: PESAN_CONTOH },
-  { nama: "Rizaldi Maulana Ridho", pesan: PESAN_CONTOH },
+  { nama: "Rizaldi Maulana Ridho", pesan: zaldi },
   { nama: "Rustu Ahmad Hafizh", pesan: rustu },
   { nama: "Syamil Hilmi Abdillah", pesan: syamil },
 ];
