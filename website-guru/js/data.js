@@ -17,13 +17,17 @@ const najib = "semangat trus ust ustadzah lov u <3";
 const achni = "selamat hari guru, wish u the best";
 const danish = "panjang umur ust ustadzah selamat hari guru";
 const reza = "terima kasih ust ustadzah atas bimbingannya selama ini, semoga selalu sehat dan bahagia. selamat hari guru!";
+const angga = "semoga sukses hingga bertemu di surga nanti";
+const mamat = "";
+const chalim = "";
+const zx = "";
 const dani = "semoga apa yang selalu dzah zahro lakukan buat kita selalu dikenang sepanjang masa";
 const PESAN_CONTOH = "Selamat Hari Guru! Terima kasih atas bimbingan dan dedikasi Anda dalam mendidik kami. Semoga selalu sehat dan bahagia. 🙏📚";
 const vio = "Terima Kasih Saya Ucapkan, Barakallah fii Ilmi, Semoga Allah membalas setiap ilmu yang diajarkan dengan pahala jariyah yang terus mengalir dan Semoga setiap langkah pengabdian bernilai ibadah dan membawa keberkahan Ustadz Dan Ustadzah";
 const SISWA = [
   { nama: "Ahmad Faiz Fitrah Athallah", pesan: fitrah },
   { nama: "Ahmad Mudzaky Al Magroiby", pesan: mujek },
-  { nama: "Airlangga Dwi Satriyanto", pesan: PESAN_CONTOH },
+  { nama: "Airlangga Dwi Satriyanto", pesan: angga },
   { nama: "Alif Fatih Sudrajat", pesan: PESAN_CONTOH },
   { nama: "Ananda Putra Vharis", pesan: PESAN_CONTOH },
   { nama: "Danish Mirza Al Athar", pesan: danish },
